@@ -1,2 +1,5 @@
 # rocket-2026
-4 launches, 2 partial failures in the beginning, problems were solved in the field to make 2 consecutive successes
+[](gallery/20260411_115735.jpg)
+
+[Short Video](https://drive.google.com/file/d/1Wfd-xxkkZrFdB5ne0FoF3FdUTY6jDXSS/view?usp=drive_link)
+
